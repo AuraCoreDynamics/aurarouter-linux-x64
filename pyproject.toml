@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aurarouter-linux-x64"
+version = "0.5.8189"
+authors = [{ name = "Steven Siebert", email = "info@auracoredynamics.com" }]
+description = "Linux x64 CPU backend for AuraRouter"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+aurarouter_linux_x64 = ["bin/**/*"]
