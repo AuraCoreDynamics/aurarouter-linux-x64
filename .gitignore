@@ -4,11 +4,9 @@ __pycache__/
 *$py.class
 
 # C extensions
-*.so
 
 # Distribution / packaging
 .Python
-src/aurarouter_linux_x64/bin/
 build/
 develop-eggs/
 dist/
